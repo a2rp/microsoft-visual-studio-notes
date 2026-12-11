@@ -2,7 +2,7 @@
 
 A beginner-friendly, hands-on learning path for Microsoft Visual Studio on Windows. It covers setup, the IDE, projects, editing, building, debugging, testing, Git, extensions, profiling, security, and deployment.
 
-> **Scaffold status:** The chapter files are intentionally empty outlines. They will be filled with beginner-friendly explanations, practical examples, exercises, challenges, and answers as the course is developed.
+> **Course status:** All 35 chapter files are complete. Chapters include beginner-friendly explanations, practical examples, exercises, challenges, and answer guidance. Visual Studio screens and tool requirements can change by release, so verify version-specific steps in the linked official documentation.
 
 ## Who these notes are for
 
@@ -90,3 +90,4 @@ Visual Studio is updated regularly. Workload names, supported languages, platfor
 ## License
 
 This learning material is provided under the MIT License. See [LICENSE](LICENSE).
+
